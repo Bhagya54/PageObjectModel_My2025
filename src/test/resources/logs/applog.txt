@@ -1,0 +1,6 @@
+INFO    2026-05-16 11:06:59,428 [main] base.BaseTest  - Test Started
+INFO    2026-05-16 11:06:59,429 [main] base.BaseTest  - Loaded config properties file
+INFO    2026-05-16 11:06:59,429 [main] base.BaseTest  - Loaded or properties file
+INFO    2026-05-16 11:07:05,114 [main] base.BaseTest  - Firefox browser opened
+INFO    2026-05-16 11:07:06,273 [main] base.BaseTest  - Navigate to url: https://www.carwale.com/
+INFO    2026-05-16 11:07:13,807 [main] base.BaseTest  - Testcase completed
